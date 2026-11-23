@@ -75,6 +75,7 @@ plugins:
       albumLoadLimit: 6
       resolveArtistsInSearch: true
       localFiles: false
+      preferPartnerApi: true
 
 metrics:
   prometheus:
