@@ -68,14 +68,11 @@ plugins:
       yandexmusic: false
       flowerytts: false
     spotify:
-      clientId: "${SPOTIFY_CLIENT_ID:464b0a1da76446f4b8bc8a608750f5b0}"
-      clientSecret: "${SPOTIFY_CLIENT_SECRET:7bb175e8cb9b450883da5da1f7f9afbf}"
       countryCode: "US"
       playlistLoadLimit: 6
       albumLoadLimit: 6
       resolveArtistsInSearch: true
       localFiles: false
-      preferPartnerApi: true
 
 metrics:
   prometheus:
