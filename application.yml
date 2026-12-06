@@ -90,6 +90,8 @@ logging:
   level:
     root: INFO
     lavalink: INFO
+    io.undertow.websockets.jsr: ERROR
+    lavalink.server.config.SentryConfiguration: ERROR
   request:
     enabled: true
     includeClientInfo: true
