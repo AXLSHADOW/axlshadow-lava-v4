@@ -54,13 +54,12 @@ plugins:
       - MUSIC
       - ANDROID_VR
       - IOS
-      - TVHTML5EMBEDDED
-      - ANDROID
       - WEB
   lavasrc:
     providers:
       - "ytsearch:\"%ISRC%\""
       - "ytsearch:%QUERY%"
+      - "scsearch:%QUERY%"
     sources:
       spotify: true
       applemusic: false
@@ -68,6 +67,8 @@ plugins:
       yandexmusic: false
       flowerytts: false
     spotify:
+      clientId: "${SPOTIFY_CLIENT_ID:}"
+      clientSecret: "${SPOTIFY_CLIENT_SECRET:}"
       countryCode: "US"
       playlistLoadLimit: 6
       albumLoadLimit: 6
